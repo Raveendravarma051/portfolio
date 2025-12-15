@@ -195,12 +195,11 @@
 
 <body class="bg-background-dark font-display">
 
-    <!-- HERO SECTION -->
     <div class="relative flex h-screen w-full flex-col dark group/design-root overflow-hidden">
         <div class="absolute inset-0 z-0">
             <div class="absolute inset-0 bg-background-dark"></div>
             <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(4,4,4,0.1),_rgba(4,4,4,0.3)_100%)]"></div>
-            <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48ZyBmaWxsPSIjMDBDNEZGIiBmaWxsLW9wYWNpdHk9IjAuMSI+PHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIyNCIvPjxwb2x5Z29uIHBvaW50cz0iMCw1MCA1MCwwIDEwMCw1MCA1MCwxMDAiLz48L2c+PC9zdmc+')] opacity-5 animate-[pulse_10s_cubic-bezier(0.4,0,0.6,1)_infinite]"></div>
+            <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48ZyBmaWxsPSIjMDBDNEZGIiBmaWxsLW9wYWNpdHk9IjAuMSI+PHJlY3QgeD0iMCI yeT0iMCI gd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIyNCIvPjxwb2x5Z29uIHBvaW50cz0iMCw1MCA1MCwwIDEwMCw1MCA1MCwxMDAiLz48L2c+PC9zdmc+')] opacity-5 animate-[pulse_10s_cubic-bezier(0.4,0,0.6,1)_infinite]"></div>
         </div>
 
         <div class="layout-container flex h-full grow flex-col z-10">
@@ -237,9 +236,8 @@
                             </button>
                         </div>
                     </header>
-                    
-                    <!-- Mobile Menu -->
-                     <div id="mobile-menu" class="hidden md:hidden absolute top-24 left-4 right-4 bg-section-dark/95 backdrop-blur-md rounded-xl border border-white/10 p-6 z-20">
+
+                    <div id="mobile-menu" class="hidden md:hidden absolute top-24 left-4 right-4 bg-section-dark/95 backdrop-blur-md rounded-xl border border-white/10 p-6 z-20">
                          <nav class="flex flex-col items-center gap-6">
                             <a class="text-white text-lg font-medium leading-normal hover:text-primary transition-colors" href="#about">About</a>
                             <a class="text-white text-lg font-medium leading-normal hover:text-primary transition-colors" href="#education">Education</a>
@@ -280,7 +278,6 @@
         </div>
     </div>
 
-    <!-- ABOUT SECTION -->
     <section id="about" class="relative flex h-auto min-h-screen w-full flex-col bg-section-dark dark group/design-root overflow-x-hidden">
         <div class="layout-container flex h-full grow flex-col">
             <div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-16">
@@ -452,7 +449,6 @@
             </div>
         </div>
     </section>
-    <!-- EXPERIENCE SECTION -->
     <section id="experience" class="relative flex h-auto min-h-screen w-full flex-col bg-section-dark dark group/design-root overflow-x-hidden">
         <div class="layout-container flex h-full grow flex-col">
             <div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-16">
@@ -464,15 +460,15 @@
                     <div class="relative pl-8 md:pl-16">
                         <div class="absolute left-0 md:left-[30px] h-full w-0.5 bg-timeline-line top-1"></div>
                         <div class="relative mb-16">
-                            <div class="absolute -left-[34px] md:-left-4 top-1 flex h-8 w-8 items-center justify-center rounded-full bg-primary ring-8 ring-section-dark">
-                                <span class="material-symbols-outlined text-white">
+                            <div class="absolute -left-[32px] md:-left-[28px] top-1 flex h-8 w-8 items-center justify-center rounded-full bg-primary ring-8 ring-section-dark">
+                                <span class="material-symbols-outlined">
                                     work
                                 </span>
                             </div>
-                            <h2 class="text-2xl font-bold text-white">Pragyashal Cloud Solutions</h2>
-                            <p class="text-primary text-sm font-medium">Full Stack Developer | July 2025 - Present</p>
+                            <h2 class="text-2xl font-bold text-white pl-12">Pragyashal Cloud Solutions</h2>
+                            <p class="text-primary text-sm font-medium pl-12">Full Stack Developer | July 2025 - Present</p>
 
-                            <div class="flex gap-2 mt-4 mb-6 flex-wrap">
+                            <div class="flex gap-2 mt-4 mb-6 flex-wrap pl-10 md:pl-0">
                                 <div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-timeline-line px-4">
                                     <p class="text-white text-sm font-medium leading-normal">React</p>
                                 </div>
@@ -529,7 +525,6 @@
         </div>
     </section>
 
-    <!-- PROJECTS (SELECTED WORKS) SECTION -->
     <section id="projects" class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark dark group/design-root overflow-x-hidden text-white">
         <div class="layout-container flex h-full grow flex-col">
             <div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-16">
@@ -549,7 +544,7 @@
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 p-4" id="project-grid">
                         <div class="group relative rounded-xl overflow-hidden cursor-pointer" data-category="javascript" data-project-card="">
-                            <div class="bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-6 aspect-video transition-transform duration-300 group-hover:scale-105" data-alt="Abstract image representing content orchestration" style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.1) 100%), url('https://images.unsplash.com/photo-1573495627361-ab2b3f434c73?q=80&w=2069&auto=format&fit=crop');">
+                            <div class="bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-6 aspect-video transition-transform duration-300 group-hover:scale-105" data-alt="Abstract image representing content orchestration" style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.1) 100%), url('https://tse2.mm.bing.net/th/id/OIP.slhfOBa-p0ol6f-FzWkEuQHaD_?pid=Api&P=0&h=180');">
                                 <h3 class="text-white text-xl font-bold leading-tight line-clamp-2">Content Orchestration</h3>
                                 <p class="text-white/80 text-sm">Seamlessly manage and distribute digital content.</p>
                             </div>
@@ -559,7 +554,7 @@
                             <div class="modal hidden fixed inset-0 bg-black/80 z-50 items-center justify-center p-4">
                                 <div class="bg-section-dark rounded-xl shadow-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto flex flex-col md:flex-row animate-fade-in-scale relative">
                                     <div class="w-full md:w-1/2">
-                                        <img alt="Detailed view of Content Orchestration project" class="rounded-t-xl md:rounded-l-xl md:rounded-t-none object-cover h-64 md:h-full w-full" src="https://images.unsplash.com/photo-1573495627361-ab2b3f434c73?q=80&w=2069&auto=format&fit=crop" />
+                                        <img alt="Detailed view of Content Orchestration project" class="rounded-t-xl md:rounded-l-xl md:rounded-t-none object-cover h-64 md:h-full w-full" src="https://tse2.mm.bing.net/th/id/OIP.slhfOBa-p0ol6f-FzWkEuQHaD_?pid=Api&P=0&h=180" />
                                     </div>
                                     <div class="w-full md:w-1/2 p-8 flex flex-col">
                                         <div class="flex-grow">
@@ -587,7 +582,7 @@
                             </div>
                         </div>
                         <div class="group relative rounded-xl overflow-hidden cursor-pointer" data-category="javascript" data-project-card="">
-                            <div class="bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-6 aspect-video transition-transform duration-300 group-hover:scale-105" data-alt="Futuristic virtual learning environment" style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.1) 100%), url('https://images.unsplash.com/photo-1580582932707-5207e3ef90a9?q=80&w=2070&auto=format&fit=crop');">
+                            <div class="bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-6 aspect-video transition-transform duration-300 group-hover:scale-105" data-alt="Futuristic virtual learning environment" style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.1) 100%), url('https://tse1.mm.bing.net/th/id/OIP.V4I-urPi_UrIbWnmz7H5SAHaES?pid=Api&P=0&h=180');">
                                 <h3 class="text-white text-xl font-bold leading-tight line-clamp-2">EduVerse</h3>
                                 <p class="text-white/80 text-sm">An immersive virtual learning environment.</p>
                             </div>
@@ -597,7 +592,7 @@
                             <div class="modal hidden fixed inset-0 bg-black/80 z-50 items-center justify-center p-4">
                                 <div class="bg-section-dark rounded-xl shadow-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto flex flex-col md:flex-row animate-fade-in-scale relative">
                                     <div class="w-full md:w-1/2">
-                                        <img alt="Detailed view of EduVerse project" class="rounded-t-xl md:rounded-l-xl md:rounded-t-none object-cover h-64 md:h-full w-full" src="https://images.unsplash.com/photo-1580582932707-5207e3ef90a9?q=80&w=2070&auto=format&fit=crop" />
+                                        <img alt="Detailed view of EduVerse project" class="rounded-t-xl md:rounded-l-xl md:rounded-t-none object-cover h-64 md:h-full w-full" src="https://tse1.mm.bing.net/th/id/OIP.V4I-urPi_UrIbWnmz7H5SAHaES?pid=Api&P=0&h=180" />
                                     </div>
                                     <div class="w-full md:w-1/2 p-8 flex flex-col">
                                         <div class="flex-grow">
@@ -614,7 +609,7 @@
                                             </div>
                                         </div>
                                         <div class="flex items-center gap-4 mt-auto">
-                                            <a class="bg-primary text-white px-6 py-2 rounded-lg font-semibold hover:bg-primary/90 transition-colors" href="#">View Live</a>
+                                            <a class="bg-primary text-white px-6 py-2 rounded-lg font-semibold hover:bg-primary/90 transition-colors" href="https://edu-academy-virid.vercel.app/" target="_blank">View Live</a>
                                             <a class="text-primary hover:underline" href="https://github.com/Raveendravarma051">View on GitHub</a>
                                         </div>
                                     </div>
@@ -625,7 +620,7 @@
                             </div>
                         </div>
                         <div class="group relative rounded-xl overflow-hidden cursor-pointer" data-category="mobile" data-project-card="">
-                            <div class="bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-6 aspect-video transition-transform duration-300 group-hover:scale-105" data-alt="A cozy local shopfront" style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.1) 100%), url('https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=2070&auto=format&fit=crop');">
+                            <div class="bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-6 aspect-video transition-transform duration-300 group-hover:scale-105" data-alt="A cozy local shopfront" style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.1) 100%), url('https://tse1.mm.bing.net/th/id/OIP.S7MXj5ToXcuWECcPFvoVKwHaE8?pid=Api&P=0&h=180');">
                                 <h3 class="text-white text-xl font-bold leading-tight line-clamp-2">Local Treasures</h3>
                                 <p class="text-white/80 text-sm">Discover hidden gems in your neighborhood.</p>
                             </div>
@@ -635,7 +630,7 @@
                             <div class="modal hidden fixed inset-0 bg-black/80 z-50 items-center justify-center p-4">
                                 <div class="bg-section-dark rounded-xl shadow-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto flex flex-col md:flex-row animate-fade-in-scale relative">
                                     <div class="w-full md:w-1/2">
-                                        <img alt="Detailed view of Local Treasures project" class="rounded-t-xl md:rounded-l-xl md:rounded-t-none object-cover h-64 md:h-full w-full" src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=2070&auto=format&fit=crop" />
+                                        <img alt="Detailed view of Local Treasures project" class="rounded-t-xl md:rounded-l-xl md:rounded-t-none object-cover h-64 md:h-full w-full" src="https://tse1.mm.bing.net/th/id/OIP.S7MXj5ToXcuWECcPFvoVKwHaE8?pid=Api&P=0&h=180" />
                                     </div>
                                     <div class="w-full md:w-1/2 p-8 flex flex-col">
                                         <div class="flex-grow">
@@ -652,7 +647,7 @@
                                             </div>
                                         </div>
                                         <div class="flex items-center gap-4 mt-auto">
-                                            <a class="bg-primary text-white px-6 py-2 rounded-lg font-semibold hover:bg-primary/90 transition-colors" href="#">View Live</a>
+                                            <a class="bg-primary text-white px-6 py-2 rounded-lg font-semibold hover:bg-primary/90 transition-colors" href="https://lt-frontend-neon.vercel.app/" target="_blank">View Live</a>
                                             <a class="text-primary hover:underline" href="https://github.com/Raveendravarma051">View on GitHub</a>
                                         </div>
                                     </div>
@@ -663,7 +658,7 @@
                             </div>
                         </div>
                         <div class="group relative rounded-xl overflow-hidden cursor-pointer" data-category="python" data-project-card="">
-                            <div class="bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-6 aspect-video transition-transform duration-300 group-hover:scale-105" data-alt="Abstract representation of data and algorithms" style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.1) 100%), url('https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=2070&auto=format&fit=crop');">
+                            <div class="bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-6 aspect-video transition-transform duration-300 group-hover:scale-105" data-alt="Abstract representation of data and algorithms" style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.1) 100%), url('https://tse2.mm.bing.net/th/id/OIP.aFBnLi5PEDMRS3kPtSG18wHaEe?pid=Api&P=0&h=180');">
                                 <h3 class="text-white text-xl font-bold leading-tight line-clamp-2">Hate Speech Detection</h3>
                                 <p class="text-white/80 text-sm">A machine learning model to identify harmful content.</p>
                             </div>
@@ -673,7 +668,7 @@
                             <div class="modal hidden fixed inset-0 bg-black/80 z-50 items-center justify-center p-4">
                                 <div class="bg-section-dark rounded-xl shadow-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto flex flex-col md:flex-row animate-fade-in-scale relative">
                                     <div class="w-full md:w-1/2">
-                                        <img alt="Detailed view of Hate Speech Detection project" class="rounded-t-xl md:rounded-l-xl md:rounded-t-none object-cover h-64 md:h-full w-full" src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=2070&auto=format&fit=crop" />
+                                        <img alt="Detailed view of Hate Speech Detection project" class="rounded-t-xl md:rounded-l-xl md:rounded-t-none object-cover h-64 md:h-full w-full" src="https://tse2.mm.bing.net/th/id/OIP.aFBnLi5PEDMRS3kPtSG18wHaEe?pid=Api&P=0&h=180" />
                                     </div>
                                     <div class="w-full md:w-1/2 p-8 flex flex-col">
                                         <div class="flex-grow">
@@ -706,7 +701,6 @@
         </div>
     </section>
 
-    <!-- CONTACT SECTION -->
     <section id="contact" class="relative flex h-auto min-h-screen w-full flex-col bg-section-dark group/design-root overflow-x-hidden">
         <div class="layout-container flex h-full grow flex-col">
             <div class="px-4 md:px-20 lg:px-40 flex flex-1 justify-center py-16">
@@ -755,7 +749,6 @@
         </div>
     </section>
 
-    <!-- FOOTER -->
     <footer class="bg-section-dark py-10">
         <div class="flex flex-col items-center text-center p-4 max-w-4xl mx-auto">
             <p class="text-lg font-medium text-white font-display">Follow Me</p>
@@ -835,4 +828,3 @@
 </body>
 
 </html>
-
